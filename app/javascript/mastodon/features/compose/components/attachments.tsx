@@ -81,7 +81,10 @@ const ComposeMediaAttachments: React.FC = () => {
         <ComposeUpload
           key={id}
           id={id}
-          showMediaControls={index === 1 || totalAttachments === 1}
+          showMediaControls={
+            totalAttachments === 1 ||
+            (totalAttachments < 5 ? index === 1 : index === 2)
+          }
           single={totalAttachments === 1}
           data-index={index}
         />
