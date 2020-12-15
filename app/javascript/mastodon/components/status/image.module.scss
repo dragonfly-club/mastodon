@@ -36,6 +36,36 @@
     grid-row: span 2;
   }
 
+  &[data-number='5'],
+  &[data-number='6'],
+  &[data-number='7'],
+  &[data-number='8'],
+  &[data-number='9'] {
+    grid-template-columns: repeat(3, 1fr);
+
+    [data-index='2'] > :is(a, img) {
+      border-start-end-radius: var(--media-radius);
+    }
+  }
+
+  &[data-number='7'],
+  &[data-number='8'],
+  &[data-number='9'] {
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  &[data-number='5'] [data-index='3'] {
+    grid-column: span 2;
+  }
+
+  &[data-number='7'] [data-index='6'] {
+    grid-column: span 3;
+  }
+
+  &[data-number='8'] [data-index='6'] {
+    grid-column: span 2;
+  }
+
   [data-index='0'] > :is(a, img) {
     border-start-start-radius: var(--media-radius);
   }
@@ -47,20 +77,31 @@
     }
   }
 
-  [data-index='1'] > :is(a, img) {
-    border-start-end-radius: var(--media-radius);
+  &[data-number='2'],
+  &[data-number='3'],
+  &[data-number='4'] {
+    [data-index='1'] > :is(a, img) {
+      border-start-end-radius: var(--media-radius);
+    }
   }
 
-  &[data-number='2'] [data-index='1'] > :is(a, img) {
-    border-end-end-radius: var(--media-radius);
-  }
-
+  &[data-number='2'] [data-index='1'] > :is(a, img),
   &[data-number='3'] [data-index='2'] > :is(a, img),
-  [data-index='3'] > :is(a, img) {
+  &[data-number='4'] [data-index='3'] > :is(a, img),
+  &[data-number='5'] [data-index='4'] > :is(a, img),
+  &[data-number='6'] [data-index='5'] > :is(a, img),
+  &[data-number='7'] [data-index='6'] > :is(a, img),
+  &[data-number='8'] [data-index='7'] > :is(a, img),
+  &[data-number='9'] [data-index='8'] > :is(a, img) {
     border-end-end-radius: var(--media-radius);
   }
 
-  &[data-number='4'] [data-index='2'] > :is(a, img) {
+  &[data-number='4'] [data-index='2'] > :is(a, img),
+  &[data-number='5'] [data-index='3'] > :is(a, img),
+  &[data-number='6'] [data-index='3'] > :is(a, img),
+  &[data-number='7'] [data-index='6'] > :is(a, img),
+  &[data-number='8'] [data-index='6'] > :is(a, img),
+  &[data-number='9'] [data-index='6'] > :is(a, img) {
     border-end-start-radius: var(--media-radius);
   }
 }

@@ -329,7 +329,7 @@ export function uploadCompose(files) {
     const media = getState().getIn(['compose', 'media_attachments']);
     const pending = getState().getIn(['compose', 'pending_media_attachments']);
     const serverConfiguration = getState().getIn(['server', 'server', 'item', 'configuration']);
-    const maxMediaAttachments = serverConfiguration?.statuses.max_media_attachments ?? 4;
+    const maxMediaAttachments = serverConfiguration?.statuses.max_media_attachments ?? 9;
     const videoSizeLimit = serverConfiguration?.media_attachments.video_size_limit;
     const imageSizeLimit = serverConfiguration?.media_attachments.image_size_limit;
 

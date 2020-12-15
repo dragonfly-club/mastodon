@@ -95,21 +95,41 @@ class Item extends PureComponent {
     let badges = [], thumbnail;
 
     let width  = 50;
-    let height = 100;
+    let height = 50;
+
+    let spans = 1;
 
     if (size === 1) {
       width = 100;
+      height = 100;
+      spans = 2;
     }
 
-    if (size === 4 || (size === 3 && index > 0)) {
-      height = 50;
+    if (size === 2) {
+      height = 100;
+    }
+
+    if (size === 3 && index === 0) {
+      height = 100;
+    }
+
+    if (size === 5 && index === 3) {
+      spans = 2;
+    }
+
+    if (size === 7 && index === 6) {
+      spans = 3;
+    }
+
+    if (size === 8 && index === 6) {
+      spans = 2;
     }
 
     const description = attachment.getIn(['translation', 'description']) || attachment.get('description');
 
     if (attachment.get('type') === 'unknown') {
       return (
-        <div className={classNames('media-gallery__item', { standalone, 'media-gallery__item--tall': height === 100, 'media-gallery__item--wide': width === 100 })} key={attachment.get('id')}>
+        <div className={classNames('media-gallery__item', { standalone, 'media-gallery__item--tall': height === 100, 'media-gallery__item--wide': width === 100 })} key={attachment.get('id')} style={{ gridColumn: `span ${spans}` }}>
           <a className='media-gallery__item-thumbnail' href={attachment.get('remote_url') || attachment.get('url')} style={{ cursor: 'pointer' }} title={description} lang={lang} target='_blank' rel='noopener'>
             <Blurhash
               hash={attachment.get('blurhash')}
@@ -188,7 +208,7 @@ class Item extends PureComponent {
     }
 
     return (
-      <div className={classNames('media-gallery__item', { standalone, 'media-gallery__item--error': this.state.error, 'media-gallery__item--tall': height === 100, 'media-gallery__item--wide': width === 100 })} key={attachment.get('id')}>
+      <div className={classNames('media-gallery__item', { standalone, 'media-gallery__item--error': this.state.error, 'media-gallery__item--tall': height === 100, 'media-gallery__item--wide': width === 100 })} key={attachment.get('id')} style={spans > 1 ? { gridColumn: `span ${spans}` } : undefined}>
         <Blurhash
           hash={attachment.get('blurhash')}
           dummy={!useBlurhash}
@@ -311,6 +331,9 @@ class MediaGallery extends PureComponent {
     } else {
       style.aspectRatio = '3 / 2';
     }
+
+    style.gridTemplateColumns = this.props.media.size < 5 ? 'repeat(2, 1fr)' : 'repeat(3, 1fr)';
+    style.gridTemplateRows = this.props.media.size < 7 ? 'repeat(2, 1fr)' : 'repeat(3, 1fr)';
 
     const size     = media.size;
     const uncached = media.every(attachment => attachment.get('type') === 'unknown');

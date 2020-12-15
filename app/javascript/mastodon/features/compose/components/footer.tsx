@@ -117,7 +117,7 @@ const selectUpload = createAppSelector(
     (state) => state.compose.get('pending_media_attachments') as number,
     (state) =>
       state.server.server.item?.configuration.statuses.max_media_attachments ??
-      4,
+      9,
     (state) => state.compose.get('resetFileKey') as number,
   ],
   (
