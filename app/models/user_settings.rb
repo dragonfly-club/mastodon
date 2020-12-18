@@ -45,6 +45,7 @@ class UserSettings
     setting :theme_color, default: 'indigo' # TODO: dynamic inclusion checking?
     setting :show_stats_in_feed, default: true
     setting :enable_noto_serif, default: false
+    setting :enable_snowfall, default: false
   end
 
   namespace :notification_emails do
