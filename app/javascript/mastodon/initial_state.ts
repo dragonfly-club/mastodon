@@ -49,6 +49,7 @@ interface InitialStateMeta {
   use_blurhash: boolean;
   use_pending_items?: boolean;
   enable_noto_serif?: boolean;
+  enable_snowfall?: boolean;
   version: string;
   sso_redirect: string;
   status_page_url: string;
