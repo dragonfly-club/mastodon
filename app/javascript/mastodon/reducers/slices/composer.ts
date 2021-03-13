@@ -348,7 +348,7 @@ export const submitComposer = createAppThunk(
     }
 
     const maxChars =
-      server.server.item?.configuration.statuses.max_characters ?? 500;
+      server.server.item?.configuration.statuses.max_characters ?? 6666;
     const textLength = length(countableText(text));
     if (textLength > maxChars) {
       dispatch(composerSlice.actions.addError('too-long'));
