@@ -48,6 +48,7 @@ interface InitialStateMeta {
   landing_page: 'about' | 'trends' | 'local_feed';
   use_blurhash: boolean;
   use_pending_items?: boolean;
+  enable_noto_serif?: boolean;
   version: string;
   sso_redirect: string;
   status_page_url: string;
