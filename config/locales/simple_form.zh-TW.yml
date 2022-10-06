@@ -276,6 +276,7 @@ zh-TW:
         setting_display_own_boosts: 於主要時間軸中顯示我自己的轉嘟
         setting_display_own_posts: 於主要時間軸中顯示我自己的嘟文
         setting_emoji_style: emoji 風格
+        setting_enable_noto_serif: 啟用襯線字體 (Noto Serif)
         setting_expand_spoilers: 永遠展開標有內容警告的嘟文
         setting_hide_network: 隱藏您的社交網路
         setting_missing_alt_text_modal: 於發出未含有 ALT 說明文字之嘟文前警告我
