@@ -40,6 +40,14 @@
 
     = custom_stylesheet
 
+    - if user_signed_in? && current_user.setting_enable_noto_serif && !current_user.setting_system_font_ui
+      - if %w(zh-HK zh-TW).include?(I18n.locale.to_s)
+        = vite_stylesheet_tag 'styles/entrypoints/noto-serif-tc.scss', media: 'all', crossorigin: 'anonymous'
+      - elsif I18n.locale.to_s == 'ja'
+        = vite_stylesheet_tag 'styles/entrypoints/noto-serif-jp.scss', media: 'all', crossorigin: 'anonymous'
+      - else
+        = vite_stylesheet_tag 'styles/entrypoints/noto-serif-sc.scss', media: 'all', crossorigin: 'anonymous'
+
     = yield :header_tags
 
   %body{ class: body_classes }

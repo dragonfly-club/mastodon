@@ -1,0 +1,64 @@
+/* noto-serif-tc-300 - latin_chinese-traditional */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    local('Noto Serif TC'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-300.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-300.woff')
+      format('woff');
+}
+
+/* noto-serif-tc-regular - latin_chinese-traditional */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local('Noto Serif TC'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-regular.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-regular.woff')
+      format('woff');
+}
+
+/* noto-serif-tc-500 - latin_chinese-traditional */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    local('Noto Serif TC'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-500.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-500.woff')
+      format('woff');
+}
+
+/* noto-serif-tc-700 - latin_chinese-traditional */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    local('Noto Serif TC'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-700.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-tc/noto-serif-tc-v23-latin_chinese-traditional-700.woff')
+      format('woff');
+}
+
+html {
+  --font-body: mastodon-font-serif, serif;
+  --font-heading: mastodon-font-serif, serif;
+}
+
+body {
+  font-family: var(--font-body) !important;
+}
