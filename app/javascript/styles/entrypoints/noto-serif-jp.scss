@@ -1,0 +1,64 @@
+/* noto-serif-jp-300 - latin_japanese */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    local('Noto Serif JP'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-300.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-300.woff')
+      format('woff');
+}
+
+/* noto-serif-jp-regular - latin_japanese */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local('Noto Serif JP'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-regular.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-regular.woff')
+      format('woff');
+}
+
+/* noto-serif-jp-500 - latin_japanese */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    local('Noto Serif JP'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-500.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-500.woff')
+      format('woff');
+}
+
+/* noto-serif-jp-700 - latin_japanese */
+@font-face {
+  font-family: mastodon-font-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    local('Noto Serif JP'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-700.woff2')
+      format('woff2'),
+    url('@/fonts/noto-serif-jp/noto-serif-jp-v21-latin_japanese-700.woff')
+      format('woff');
+}
+
+html {
+  --font-body: mastodon-font-serif, serif;
+  --font-heading: mastodon-font-serif, serif;
+}
+
+body {
+  font-family: var(--font-body) !important;
+}
