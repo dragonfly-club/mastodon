@@ -1038,6 +1038,12 @@ zh-HK:
     hint_html: "<strong>温馨提示</strong> 我們在未來一小時內不會再要求你填寫密碼。"
     invalid_password: 密碼錯誤
     prompt: 確認密碼以繼續
+  color_theme:
+    cherry: 櫻桃色
+    granite: 花崗岩
+    lagoon: 潟湖色
+    purple: 紫色
+    tangerine: 柑橘色
   crypto:
     errors:
       invalid_key: 不是一個有效的 Ed25519 或 Curve25519 密鑰
@@ -1593,6 +1599,8 @@ zh-HK:
       too_late: 對此次警告提出申訴已經太遲
   tags:
     does_not_match_previous_name: 和舊有名稱並不符合
+  themes:
+    tangerineui: Tangerine Neue
   time:
     formats:
       default: "%Y年%b月%d日 %H:%M"

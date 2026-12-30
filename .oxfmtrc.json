@@ -21,6 +21,7 @@
 
     // Vendored CSS
     "app/javascript/styles/mastodon/reset.scss",
+    "app/javascript/styles/tangerineui/_theme.scss",
 
     // Automatically generated
     "/app/javascript/mastodon/features/emoji/emoji_map.json",

@@ -1726,11 +1726,16 @@ zh-CN:
     dark: 深色
     light: 浅色
   color_theme:
+    cherry: 樱桃色
     cyan: 青蓝色
+    granite: 花岗岩
     indigo: 靛蓝色
+    lagoon: 潟湖色
     lime: 黄绿色
     orange: 橙色
     pink: 粉色
+    purple: 紫色
+    tangerine: 柑橘色
   contrast:
     auto: 自动
     high: 高
@@ -2471,6 +2476,7 @@ zh-CN:
     title: "%{domain} 更新了服务条款"
   themes:
     default: Mastodon
+    tangerineui: Tangerine Neue
   time:
     formats:
       default: "%Y年%m月%d日 %H:%M"

@@ -1752,11 +1752,16 @@ en:
     dark: Dark
     light: Light
   color_theme:
+    cherry: Cherry
     cyan: Cyan
+    granite: Granite
     indigo: Indigo
+    lagoon: Lagoon
     lime: Lime
     orange: Orange
     pink: Pink
+    purple: Purple
+    tangerine: Tangerine
   contrast:
     auto: Auto
     high: High
@@ -2530,6 +2535,7 @@ en:
     title: The terms of service of %{domain} are changing
   themes:
     default: Mastodon
+    tangerineui: Tangerine Neue
   time:
     formats:
       default: "%b %d, %Y, %H:%M"

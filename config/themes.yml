@@ -6,3 +6,11 @@ default:
     - pink
     - orange
     - cyan
+tangerineui:
+  path: styles/tangerineui.scss
+  colors:
+    - tangerine
+    - purple
+    - cherry
+    - lagoon
+    - granite

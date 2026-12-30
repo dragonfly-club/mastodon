@@ -55,8 +55,8 @@
 }
 
 html {
-  --font-body: mastodon-font-serif, serif;
-  --font-heading: mastodon-font-serif, serif;
+  --font-body: mastodon-font-serif, serif !important;
+  --font-heading: mastodon-font-serif, serif !important;
 }
 
 body {
